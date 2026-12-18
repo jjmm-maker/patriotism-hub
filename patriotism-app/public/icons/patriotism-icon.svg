@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="100" fill="#faf9f5"/>
+  <rect x="76" y="76" width="360" height="360" rx="78" fill="#171717"/>
+  <path d="M76 190h360v66H76z" fill="#ffdf78"/>
+  <path d="M76 256h360v66H76z" fill="#b93636"/>
+  <circle cx="256" cy="256" r="91" fill="#fff" stroke="#171717" stroke-width="12"/>
+  <path d="M256 183l19 45 48 4-36 31 11 47-42-25-42 25 11-47-36-31 48-4z" fill="#e8b900"/>
+  <text x="256" y="390" font-family="Arial,sans-serif" font-size="35" font-weight="bold" text-anchor="middle" fill="#fff">PATRIOTISM</text>
+</svg>

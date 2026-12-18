@@ -8,9 +8,21 @@ import SchoolsPanel from "@/components/schools-panel";
 import AdministrationPanel from "@/components/administration-panel";
 import MeetingsPanel from "@/components/meetings-panel";
 import SchoolReportsPanel from "@/components/school-reports-panel";
+import ExploreUganda from "@/components/explore-uganda";
 
-const navigation = [
+type PageName =
+  | "Overview"
+  | "Announcements"
+  | "Discussions"
+  | "School reports"
+  | "Meetings"
+  | "Schools"
+  | "Administration"
+  | "Explore Uganda";
+
+const navigation: { name: PageName; icon: string }[] = [
   { name: "Overview", icon: "◫" },
+  { name: "Explore Uganda", icon: "🌍" },
   { name: "Announcements", icon: "▤" },
   { name: "Discussions", icon: "◎" },
   { name: "School reports", icon: "▥" },
@@ -19,7 +31,13 @@ const navigation = [
   { name: "Administration", icon: "⚙" },
 ];
 
-const activities = [
+const activities: {
+  initials: string;
+  title: string;
+  detail: string;
+  status: string;
+  page: PageName;
+}[] = [
   {
     initials: "NA",
     title: "National announcements",
@@ -44,7 +62,7 @@ const activities = [
 ];
 
 export default function Home() {
-  const [activePage, setActivePage] = useState("Overview");
+  const [activePage, setActivePage] = useState<PageName>("Overview");
   const [notice, setNotice] = useState("");
   const [dashboardStats, setDashboardStats] = useState({
     schools: "—",
@@ -94,7 +112,7 @@ export default function Home() {
     };
   }, []);
 
-  function choosePage(name: string) {
+  function choosePage(name: PageName) {
     setActivePage(name);
     setNotice("");
   }
@@ -120,74 +138,7 @@ export default function Home() {
 
   return (
     <main className="hub">
-      {activePage === "Administration" ? (
-        <div className="min-h-screen bg-black p-4 text-white sm:p-8">
-          <button
-            type="button"
-            onClick={() => choosePage("Overview")}
-            className="mb-6 rounded-xl border border-gray-700 px-4 py-2 text-sm text-gray-200 transition hover:border-green-500"
-          >
-            ← Back to overview
-          </button>
-          <AdministrationPanel />
-        </div>
-      ) : activePage === "School reports" ? (
-        <div className="min-h-screen bg-black p-4 text-white sm:p-8">
-          <button
-            type="button"
-            onClick={() => choosePage("Overview")}
-            className="mb-5 rounded-lg border border-green-800 px-4 py-2 text-sm text-green-300 hover:bg-green-950"
-          >
-            ← Back to overview
-          </button>
-          <SchoolReportsPanel />
-        </div>
-      ) : activePage === "Schools" ? (
-        <div className="min-h-screen bg-black p-4 text-white sm:p-8">
-          <button
-            type="button"
-            onClick={() => choosePage("Overview")}
-            className="mb-6 rounded-xl border border-gray-700 px-4 py-2 text-sm text-gray-200 transition hover:border-green-500"
-          >
-            ← Back to overview
-          </button>
-          <SchoolsPanel />
-        </div>
-      ) : activePage === "Meetings" ? (
-        <div className="min-h-screen bg-black p-4 text-white sm:p-8">
-          <button
-            type="button"
-            onClick={() => choosePage("Overview")}
-            className="mb-6 rounded-xl border border-gray-700 px-4 py-2 text-sm text-gray-200 transition hover:border-green-500"
-          >
-            ← Back to overview
-          </button>
-          <MeetingsPanel />
-        </div>
-      ) : activePage === "Discussions" ? (
-        <div className="min-h-screen bg-black p-4 text-white sm:p-8">
-          <button
-            type="button"
-            onClick={() => choosePage("Overview")}
-            className="mb-6 rounded-xl border border-gray-700 px-4 py-2 text-sm text-gray-200 transition hover:border-green-500"
-          >
-            ← Back to overview
-          </button>
-          <DiscussionsPanel />
-        </div>
-      ) : activePage === "Announcements" ? (
-        <div className="min-h-screen bg-black p-4 text-white sm:p-8">
-          <button
-            type="button"
-            onClick={() => choosePage("Overview")}
-            className="mb-6 rounded-xl border border-gray-700 px-4 py-2 text-sm text-gray-200 transition hover:border-green-500"
-          >
-            ← Back to overview
-          </button>
-          <AnnouncementsPanel />
-        </div>
-      ) : (
-        <>
+      <>
           <aside className="sidebar">
             <div className="brand">
               <div className="brand-emblem">P</div>
@@ -271,6 +222,8 @@ export default function Home() {
             </header>
 
             <div className="page-content">
+              {activePage === "Overview" ? (
+                <>
               <section className="welcome-row">
                 <div>
                   <div className="eyebrow">
@@ -284,7 +237,7 @@ export default function Home() {
                   <p className="welcome-description">
                     {activePage === "Overview"
                       ? "One connected space to coordinate patriotism programmes across Uganda's schools."
-                      : `A shared workspace for ${activePage.toLowerCase()} and national school coordination.`}
+                      : `A shared workspace for ${String(activePage).toLowerCase()} and national school coordination.`}
                   </p>
                 </div>
                 <button
@@ -438,10 +391,21 @@ export default function Home() {
                 <span>Patriotism School Hub</span>
                 <span>Early prototype · Supabase-connected announcements</span>
               </footer>
+                </>
+              ) : (
+                <section className={`module-page ${activePage === "Explore Uganda" ? "explore-module" : "standard-module"}`}>
+                  {activePage === "Explore Uganda" && <ExploreUganda />}
+                  {activePage === "Announcements" && <AnnouncementsPanel />}
+                  {activePage === "Discussions" && <DiscussionsPanel />}
+                  {activePage === "School reports" && <SchoolReportsPanel />}
+                  {activePage === "Meetings" && <MeetingsPanel />}
+                  {activePage === "Schools" && <SchoolsPanel />}
+                  {activePage === "Administration" && <AdministrationPanel />}
+                </section>
+              )}
             </div>
           </section>
         </>
-      )}
     </main>
   );
 }

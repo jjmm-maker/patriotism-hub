@@ -12,7 +12,7 @@
   --muted: #a3b5a7;
 }
 
-@theme inline {
+ inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
@@ -1742,3 +1742,1109 @@ input:focus-visible {
   }
 }
 
+
+/* ===== Unified Patriotism Hub workspace ===== */
+
+.main-area {
+  min-width: 0;
+  flex: 1;
+}
+
+.page-content {
+  min-width: 0;
+}
+
+.module-page {
+  width: 100%;
+  max-width: 1440px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 28px 0 48px;
+}
+
+.module-page > * {
+  min-width: 0;
+}
+
+.module-page h1,
+.module-page h2,
+.module-page h3 {
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+}
+
+.module-page button {
+  cursor: pointer;
+}
+
+.module-page input,
+.module-page select,
+.module-page textarea {
+  max-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .module-page {
+    padding: 20px 0 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .module-page {
+    padding: 16px 0 24px;
+  }
+}
+
+/* ==========================================
+   PATRIOTISM HUB — UGANDA DESIGN SYSTEM
+   ========================================== */
+
+:root {
+  --background: #faf9f5;
+  --foreground: #171717;
+  --panel: #ffffff;
+  --panel-hover: #fff8e6;
+  --border: #e9e4d9;
+  --green: #e8b900;
+  --green-light: #ffdf78;
+  --muted: #77736b;
+
+  --uganda-yellow: #ffdf78;
+  --uganda-red: #b93636;
+  --uganda-black: #171717;
+  --cream: #faf9f5;
+}
+
+html,
+body {
+  background: var(--cream);
+  color: var(--foreground);
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid #e8b900;
+  outline-offset: 3px;
+}
+
+.hub {
+  background: var(--cream);
+  color: var(--uganda-black);
+}
+
+/* Sidebar */
+.sidebar {
+  background: #ffffff;
+  border-right: 1px solid var(--border);
+  box-shadow: 3px 0 18px rgba(0, 0, 0, 0.025);
+}
+
+.brand-emblem {
+  background: var(--uganda-yellow);
+  color: var(--uganda-black);
+  border-radius: 14px;
+}
+
+.brand-name {
+  color: var(--uganda-black);
+}
+
+.brand-subtitle {
+  color: #8b7950;
+}
+
+.workspace {
+  background: #fff8e6;
+  border: 1px solid #f1e4bd;
+  border-radius: 15px;
+}
+
+.workspace-icon {
+  background: var(--uganda-yellow);
+  color: var(--uganda-black);
+}
+
+.workspace-copy strong {
+  color: var(--uganda-black);
+}
+
+.workspace-copy span {
+  color: var(--muted);
+}
+
+.workspace-label,
+.nav-label {
+  color: #958b78;
+}
+
+/* Navigation */
+.nav-item {
+  color: #625f59;
+  border-radius: 13px;
+}
+
+.nav-item:hover {
+  background: #fff8e6;
+  color: var(--uganda-black);
+}
+
+.nav-item.active {
+  background: var(--uganda-yellow);
+  color: var(--uganda-black);
+  font-weight: 800;
+}
+
+.help-card {
+  background: #fff8e6;
+  border: 1px solid #f0e2b9;
+  color: var(--uganda-black);
+  border-radius: 17px;
+}
+
+.help-card p,
+.profile-copy span {
+  color: var(--muted);
+}
+
+.profile {
+  border-top: 1px solid var(--border);
+}
+
+.avatar,
+.top-avatar {
+  background: var(--uganda-black);
+  color: white;
+}
+
+/* Main workspace */
+.main-area {
+  background: var(--cream);
+  color: var(--uganda-black);
+  min-width: 0;
+}
+
+.topbar {
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid var(--border);
+  color: var(--uganda-black);
+}
+
+.breadcrumb span {
+  color: #817b70;
+}
+
+.breadcrumb strong {
+  color: var(--uganda-black);
+}
+
+.preview-badge {
+  background: #fff4cf;
+  color: #765900;
+  border: 1px solid #f0dfaa;
+}
+
+.icon-button {
+  background: #fff8e6;
+  color: var(--uganda-black);
+  border: 1px solid #f0e4c6;
+}
+
+.page-content {
+  background: var(--cream);
+  color: var(--uganda-black);
+}
+
+.welcome-row h1,
+.section-heading h2,
+.panel-heading h2 {
+  color: var(--uganda-black);
+}
+
+.welcome-description,
+.section-heading p,
+.panel-heading p {
+  color: #77736b;
+}
+
+/* Welcome banner */
+.welcome-banner {
+  background: linear-gradient(115deg, #ffe9a6 0%, #ffdf78 65%, #f7ca45 100%);
+  border: 1px solid #f1d57d;
+  color: var(--uganda-black);
+  border-radius: 23px;
+  box-shadow: 0 8px 24px rgba(133, 102, 0, 0.07);
+}
+
+.welcome-banner h2,
+.welcome-banner p {
+  color: var(--uganda-black);
+}
+
+.banner-tag {
+  color: #735500;
+}
+
+.banner-button,
+.primary-button {
+  background: var(--uganda-black);
+  color: #ffffff;
+  border-radius: 13px;
+}
+
+.banner-button:hover,
+.primary-button:hover {
+  background: var(--uganda-red);
+  color: white;
+}
+
+/* Dashboard cards */
+.stat-card,
+.panel,
+.activity-item {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  color: var(--uganda-black);
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(34, 29, 15, 0.045);
+}
+
+.stat-card:hover,
+.activity-item:hover {
+  background: #fffdf7;
+  border-color: #e8d18b;
+}
+
+.stat-value,
+.stat-title,
+.activity-copy strong {
+  color: var(--uganda-black);
+}
+
+.stat-label,
+.stat-foot,
+.activity-copy span {
+  color: #77736b;
+}
+
+.stat-icon {
+  background: #fff2c8;
+  color: #8c6b00;
+  border-radius: 12px;
+}
+
+.activity-avatar {
+  background: #fff0bd;
+  color: var(--uganda-black);
+}
+
+.coordination-note {
+  background: #fff8e6;
+  border: 1px solid #f0e4c6;
+  border-radius: 15px;
+  color: var(--uganda-black);
+}
+
+.coordination-note p {
+  color: #6f6a60;
+}
+
+.footer {
+  color: #898276;
+  border-top: 1px solid var(--border);
+}
+
+/* Shared page buttons and notices */
+.notice {
+  background: #fff4cf;
+  border: 1px solid #ead38a;
+  color: #624b00;
+  border-radius: 14px;
+}
+
+.period-label {
+  background: #fff1c2;
+  color: #795d00;
+}
+
+/* Light surfaces for existing Tailwind-based panels */
+.hub .main-area .page-content .bg-black,
+.hub .main-area .page-content .bg-gray-950,
+.hub .main-area .page-content .bg-gray-900 {
+  background-color: #ffffff !important;
+  color: var(--uganda-black) !important;
+}
+
+.hub .main-area .page-content .text-white,
+.hub .main-area .page-content .text-gray-200,
+.hub .main-area .page-content .text-gray-300 {
+  color: var(--uganda-black) !important;
+}
+
+.hub .main-area .page-content .text-gray-400,
+.hub .main-area .page-content .text-gray-500 {
+  color: #77736b !important;
+}
+
+.hub .main-area .page-content .border-gray-800,
+.hub .main-area .page-content .border-gray-700 {
+  border-color: var(--border) !important;
+}
+
+.hub .main-area .page-content .bg-green-950 {
+  background: #fff4cf !important;
+}
+
+.hub .main-area .page-content .text-green-200,
+.hub .main-area .page-content .text-green-300,
+.hub .main-area .page-content .text-green-500 {
+  color: #8a6900 !important;
+}
+
+.hub .main-area .page-content .border-green-800 {
+  border-color: #ead38a !important;
+}
+
+.hub .main-area .page-content .bg-green-600 {
+  background: var(--uganda-yellow) !important;
+  color: var(--uganda-black) !important;
+}
+
+.hub .main-area .page-content .bg-green-600:hover {
+  background: #f1c83f !important;
+}
+
+/* Form controls */
+.hub input,
+.hub textarea,
+.hub select {
+  background-color: #ffffff;
+  color: var(--uganda-black);
+  border-color: #ded8cb;
+  border-radius: 12px;
+}
+
+.hub input::placeholder,
+.hub textarea::placeholder {
+  color: #999287;
+}
+
+.hub label {
+  color: #45413b;
+}
+
+/* Mobile adjustments */
+@media (max-width: 760px) {
+  .hub {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    flex: none;
+    padding: 15px;
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .brand {
+    margin-bottom: 14px;
+  }
+
+  .sidebar-bottom {
+    display: none;
+  }
+
+  .main-area {
+    width: 100%;
+  }
+
+  .topbar {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .page-content {
+    padding: 20px 15px;
+  }
+
+  .welcome-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .welcome-banner {
+    padding: 22px;
+  }
+
+  .stat-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+/* ==========================================
+   PATRIOTISM HUB — PROFESSIONAL BRAND FINISH
+   ========================================== */
+
+:root {
+  --background: #faf9f6;
+  --foreground: #171717;
+  --panel: #ffffff;
+  --panel-hover: #fffaf0;
+  --border: #e9e5dc;
+  --green: #f5c928;
+  --green-light: #ffe27a;
+  --muted: #77736b;
+  --uganda-yellow: #f5c928;
+  --uganda-red: #b93636;
+  --uganda-black: #171717;
+}
+
+/* Stronger brand identity */
+.brand-emblem {
+  background: linear-gradient(145deg, #f5c928 0 55%, #b93636 55% 100%);
+  color: #171717;
+  box-shadow: 0 4px 12px rgba(185, 54, 54, 0.12);
+}
+
+.brand-name {
+  letter-spacing: 0.09em;
+  font-weight: 900;
+}
+
+.brand-subtitle {
+  letter-spacing: 0.2em;
+  font-weight: 700;
+}
+
+/* Navigation */
+.nav-item {
+  min-height: 44px;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.nav-item.active {
+  background: #fff0b5;
+  color: #171717;
+  border-left: 4px solid #b93636;
+  box-shadow: inset 0 0 0 1px rgba(245, 201, 40, 0.2);
+}
+
+.nav-item.active .nav-icon {
+  color: #b93636;
+}
+
+.nav-item:hover:not(.active) {
+  background: #fff8e7;
+}
+
+/* Main welcome area */
+.welcome-banner {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(110deg, #ffe9a6 0%, #ffdf78 68%, #f5c928 100%);
+  border: 1px solid #efd37b;
+  box-shadow: 0 10px 28px rgba(114, 83, 0, 0.09);
+}
+
+.welcome-banner::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 110px;
+  height: 7px;
+  background: linear-gradient(
+    to right,
+    #171717 0 33%,
+    #f5c928 33% 66%,
+    #b93636 66% 100%
+  );
+  border-radius: 8px 0 0 0;
+}
+
+/* Primary actions */
+.primary-button {
+  background: #171717;
+  color: #ffffff;
+  font-weight: 750;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: transform 180ms ease, background 180ms ease;
+}
+
+.primary-button:hover {
+  background: #b93636;
+  transform: translateY(-1px);
+}
+
+.banner-button {
+  background: #171717;
+  color: #ffffff;
+}
+
+.banner-button:hover {
+  background: #b93636;
+}
+
+/* Dashboard statistics */
+.stat-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.stat-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  background: #f5c928;
+}
+
+.stat-card:nth-child(2)::before {
+  background: #b93636;
+}
+
+.stat-card:nth-child(3)::before {
+  background: #171717;
+}
+
+.stat-card:nth-child(4)::before {
+  background: #f5c928;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgba(30, 25, 15, 0.08);
+}
+
+/* Shared cards */
+.panel,
+.stat-card,
+.activity-item {
+  border: 1px solid #e9e5dc;
+  box-shadow: 0 5px 18px rgba(30, 25, 15, 0.045);
+}
+
+.panel {
+  border-radius: 20px;
+}
+
+.section-heading {
+  margin-top: 30px;
+}
+
+.section-heading h2,
+.panel-heading h2 {
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+/* Red accents for important information */
+.nav-dot,
+.status-dot {
+  background: #b93636;
+}
+
+.notice {
+  background: #fff0ed;
+  border-color: #efc6bf;
+  color: #8e2929;
+}
+
+.preview-badge {
+  background: #fff3c9;
+  color: #765600;
+  border-color: #f0d989;
+}
+
+/* Form and search focus */
+.hub input:focus,
+.hub textarea:focus,
+.hub select:focus {
+  border-color: #d7aa16;
+  box-shadow: 0 0 0 3px rgba(245, 201, 40, 0.16);
+}
+
+/* Responsive navigation and cards */
+@media (max-width: 760px) {
+  .nav-item.active {
+    border-left: 0;
+    border-bottom: 3px solid #b93636;
+  }
+
+  .stat-card {
+    border-radius: 16px;
+  }
+
+  .welcome-banner {
+    border-radius: 18px;
+  }
+}
+
+
+/* ==========================================
+   PATRIOTISM HUB — GRAPHITE / RED / GOLD
+   ========================================== */
+
+:root {
+  --background: #202020;
+  --foreground: #f7f7f7;
+  --panel: #303030;
+  --panel-hover: #3b3532;
+  --border: #494342;
+  --green: #f5c928;
+  --green-light: #ffe17a;
+  --muted: #c0bdbb;
+
+  --uganda-yellow: #ffd21f;
+  --uganda-red: #f02d35;
+  --uganda-black: #171717;
+}
+
+/* Faded geometric Uganda-inspired background */
+html,
+body {
+  background: #202020 !important;
+  color: #f7f7f7;
+}
+
+body {
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.13;
+  background:
+    linear-gradient(135deg, transparent 0 39%, #f02d35 39% 45%, transparent 45% 51%, #ffd21f 51% 56%, transparent 56%),
+    linear-gradient(45deg, transparent 0 40%, #171717 40% 47%, transparent 47% 54%, #f02d35 54% 60%, transparent 60%),
+    linear-gradient(135deg, #171717 0 25%, transparent 25% 75%, #ffd21f 75% 82%, transparent 82%);
+  background-size: 520px 520px, 620px 620px, 760px 760px;
+  background-position: center, 20% 30%, right bottom;
+}
+
+.hub {
+  position: relative;
+  z-index: 1;
+  background: transparent !important;
+  color: #f7f7f7;
+}
+
+/* Navigation rail */
+.sidebar {
+  background: rgba(25, 25, 25, 0.96) !important;
+  border-color: #414141 !important;
+  backdrop-filter: blur(18px);
+}
+
+.brand-name,
+.brand-subtitle,
+.workspace-copy strong,
+.nav-label,
+.workspace-label {
+  color: #ffffff !important;
+}
+
+.brand-emblem {
+  background: linear-gradient(145deg, #ffd21f 0 48%, #f02d35 48% 100%) !important;
+  color: #171717 !important;
+}
+
+.nav-item {
+  color: #d2d2d2 !important;
+  border-radius: 12px;
+}
+
+.nav-item.active {
+  background: linear-gradient(100deg, #ffd21f, #f5a623) !important;
+  color: #171717 !important;
+  border: 0 !important;
+  box-shadow: 0 5px 18px rgba(255, 190, 20, 0.2);
+}
+
+.nav-item.active .nav-icon {
+  color: #171717 !important;
+}
+
+/* Main content */
+.main-area {
+  background: transparent !important;
+}
+
+.topbar {
+  background: rgba(32, 32, 32, 0.88) !important;
+  border-color: #454545 !important;
+  backdrop-filter: blur(16px);
+}
+
+.breadcrumb,
+.breadcrumb strong,
+.page-content h1,
+.page-content h2,
+.page-content h3 {
+  color: #ffffff;
+}
+
+.welcome-description,
+.section-heading p,
+.panel-heading p {
+  color: #c4c4c4 !important;
+}
+
+/* Hero panel */
+.welcome-banner {
+  background:
+    radial-gradient(ellipse at 85% 20%, rgba(240, 45, 53, 0.3), transparent 42%),
+    linear-gradient(120deg, #38302e, #252525 72%) !important;
+  border: 1px solid #65504a !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+.welcome-banner h2,
+.welcome-banner p {
+  color: #ffffff !important;
+}
+
+.banner-tag {
+  color: #ffd21f !important;
+}
+
+.banner-button,
+.primary-button {
+  background: linear-gradient(110deg, #f02d35, #c91f2b) !important;
+  color: #ffffff !important;
+  border: 0 !important;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(240, 45, 53, 0.23);
+}
+
+.banner-button:hover,
+.primary-button:hover {
+  background: #ffd21f !important;
+  color: #171717 !important;
+}
+
+/* Dashboard cards */
+.stat-card,
+.panel,
+.activity-item {
+  background: rgba(49, 49, 49, 0.96) !important;
+  color: #ffffff !important;
+  border: 1px solid #505050 !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  border-radius: 17px;
+}
+
+.stat-card::before {
+  background: linear-gradient(to bottom, #ffd21f, #f02d35) !important;
+}
+
+.stat-value {
+  color: #ffd21f !important;
+}
+
+.stat-title,
+.stat-foot,
+.activity-copy strong,
+.activity-copy span {
+  color: #eeeeee !important;
+}
+
+.activity-item:hover {
+  background: #414141 !important;
+  border-color: #e6b91d !important;
+}
+
+.activity-avatar {
+  background: linear-gradient(145deg, #f02d35, #9d1830) !important;
+  color: #ffffff !important;
+}
+
+/* Programme sections and forms */
+.hub .page-content [class*="bg-white"],
+.hub .page-content [class*="bg-gray-50"] {
+  background: #353535 !important;
+  color: #ffffff !important;
+}
+
+.hub .page-content [class*="bg-gray-950"],
+.hub .page-content [class*="bg-gray-900"],
+.hub .page-content [class*="bg-black"] {
+  background: #292929 !important;
+}
+
+.hub .page-content [class*="text-gray-900"],
+.hub .page-content [class*="text-gray-800"],
+.hub .page-content [class*="text-black"] {
+  color: #ffffff !important;
+}
+
+.hub .page-content [class*="text-gray-500"],
+.hub .page-content [class*="text-gray-400"] {
+  color: #c4c4c4 !important;
+}
+
+.hub .page-content [class*="border-gray"] {
+  border-color: #555 !important;
+}
+
+.hub input,
+.hub textarea,
+.hub select {
+  background: #242424 !important;
+  color: #ffffff !important;
+  border: 1px solid #5a5350 !important;
+}
+
+.hub input::placeholder,
+.hub textarea::placeholder {
+  color: #aaa !important;
+}
+
+.hub label {
+  color: #eeeeee !important;
+}
+
+/* Yellow and red status accents */
+.preview-badge {
+  background: #493b13 !important;
+  color: #ffdc55 !important;
+  border-color: #80691c !important;
+}
+
+.notice {
+  background: #4b2527 !important;
+  color: #ffffff !important;
+  border-color: #a63b40 !important;
+}
+
+.footer {
+  color: #aaa !important;
+  border-color: #494949 !important;
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+  .sidebar {
+    background: rgba(25, 25, 25, 0.98) !important;
+  }
+
+  .nav-item.active {
+    border-bottom: 3px solid #f02d35 !important;
+  }
+
+  .stat-card,
+  .panel {
+    border-radius: 15px;
+  }
+}
+
+
+/* BLACK TEXT ON WHITE SURFACES */
+.hub .page-content [class*="bg-white"],
+.hub .page-content [class*="bg-gray-50"] {
+  background: #ffffff !important;
+  color: #171717 !important;
+}
+
+.hub .page-content [class*="bg-white"] *,
+.hub .page-content [class*="bg-gray-50"] * {
+  color: #171717 !important;
+}
+
+.hub .page-content [class*="bg-white"] input,
+.hub .page-content [class*="bg-white"] textarea,
+.hub .page-content [class*="bg-white"] select {
+  background: #ffffff !important;
+  color: #171717 !important;
+}
+/* ==========================================
+   CONSISTENT TEXT CONTRAST
+   Black on light surfaces, white on dark
+   ========================================== */
+
+/* Default text throughout page content */
+.hub .page-content,
+.hub .page-content * {
+  color: #171717 !important;
+}
+
+/* Dark cards, panels and containers */
+.hub .page-content [class*="bg-gray-950"],
+.hub .page-content [class*="bg-gray-900"],
+.hub .page-content [class*="bg-black"],
+.hub .page-content [class*="bg-[#"] {
+  color: #ffffff !important;
+}
+
+.hub .page-content [class*="bg-gray-950"] *,
+.hub .page-content [class*="bg-gray-900"] *,
+.hub .page-content [class*="bg-black"] *,
+.hub .page-content [class*="bg-[#"] * {
+  color: #ffffff !important;
+}
+
+/* Dark welcome banner */
+.hub .welcome-banner,
+.hub .welcome-banner * {
+  color: #ffffff !important;
+}
+
+/* Form fields remain readable */
+.hub .page-content input,
+.hub .page-content textarea,
+.hub .page-content select {
+  color: #171717 !important;
+  background: #ffffff !important;
+}
+
+/* Placeholder text */
+.hub .page-content input::placeholder,
+.hub .page-content textarea::placeholder {
+  color: #777777 !important;
+}
+/* Coordination overview — red typography */
+.hub .section-heading h2,
+.hub .section-heading p,
+.hub .section-heading .period-label {
+  color: #f02d35 !important;
+}/* RED TEXT FROM COORDINATION OVERVIEW DOWNWARDS */
+.hub .page-content .section-heading,
+.hub .page-content .section-heading ~ * {
+  color: #f02d35 !important;
+}
+
+.hub .page-content .section-heading *,
+.hub .page-content .section-heading ~ * * {
+  color: #f02d35 !important;
+}
+
+/* Preserve white text on dark cards */
+.hub .page-content .stat-card *,
+.hub .page-content .panel *,
+.hub .page-content .activity-item * {
+  color: #ffffff !important;
+}
+
+/* Keep key numbers yellow */
+.hub .page-content .stat-value {
+  color: #ffd21f !important;
+}
+
+
+/* ==========================================
+   STANDARD MODULES — MATCH THE OVERVIEW
+   Explore Uganda intentionally excluded.
+   ========================================== */
+
+.module-page.standard-module {
+  color: #171717;
+  background: transparent;
+}
+
+.standard-module h1,
+.standard-module h2,
+.standard-module h3,
+.standard-module h4 {
+  color: #171717 !important;
+}
+
+.standard-module p,
+.standard-module label,
+.standard-module small {
+  color: #625f59;
+}
+
+/* Replace dark Tailwind panels and inline dark panels */
+.standard-module [class*="bg-gray-950"],
+.standard-module [class*="bg-gray-900"],
+.standard-module [class*="bg-gray-800"],
+.standard-module [class*="bg-[#0b110d]"],
+.standard-module [style*="background"] {
+  background: #ffffff !important;
+}
+
+/* Replace dark borders */
+.standard-module [class*="border-gray-800"],
+.standard-module [class*="border-gray-700"],
+.standard-module [style*="border"] {
+  border-color: #e9e4d9 !important;
+}
+
+/* Make previously white or pale inline text readable */
+.standard-module [style*="color: #FFFFFF"],
+.standard-module [style*="color: #FFFFFF"],
+.standard-module [style*="color: #D1D5DB"],
+.standard-module [style*="color: #A7B0A9"],
+.standard-module [style*="color: #8D998F"],
+.standard-module [style*="color: #7F8B82"],
+.standard-module [style*="color: #718075"],
+.standard-module [style*="color: #86EFAC"],
+.standard-module [style*="color: #4ADE80"],
+.standard-module [class*="text-white"],
+.standard-module [class*="text-gray-100"],
+.standard-module [class*="text-gray-200"],
+.standard-module [class*="text-gray-300"],
+.standard-module [class*="text-gray-400"] {
+  color: #171717 !important;
+}
+
+/* Consistent light form controls */
+.standard-module input,
+.standard-module select,
+.standard-module textarea {
+  background: #ffffff !important;
+  color: #171717 !important;
+  border: 1px solid #e9e4d9 !important;
+  border-radius: 12px;
+  padding: 11px 13px;
+}
+
+.standard-module input::placeholder,
+.standard-module textarea::placeholder {
+  color: #8b867d !important;
+}
+
+/* Uganda-yellow action buttons */
+.standard-module button {
+  background: #e8b900 !important;
+  color: #171717 !important;
+  border: 1px solid #d5a900 !important;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.standard-module button:hover {
+  background: #ffdf78 !important;
+}
+
+/* Comfortable spacing and rounded module content */
+.standard-module form,
+.standard-module aside,
+.standard-module [class*="rounded"] {
+  border-radius: 15px;
+}
+
+.standard-module hr {
+  border-color: #e9e4d9;
+}
+
+@media (max-width: 768px) {
+  .module-page.standard-module {
+    padding: 12px;
+  }
+}
